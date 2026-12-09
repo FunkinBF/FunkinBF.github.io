@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Прототип дневника — Вид ученика (успеваемость)</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="images/logo.svg" type="image/x-icon">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header__container">
+                <nav class="header__nav">
+                    <div class="header__logo">
+                        <img src="images/logo.svg" alt="" width="48">
+                        <p class="header__logo-text">PROTO-D</p>
+                    </div>
+                    <ul class="header__list">
+                        <li class="header__list-item">
+                            <a class="header__list-link active" href="PROTO-D-student.html">
+                                <img src="images/icons/user.svg" alt="" class="header__icon" width="40">Вид ученика
+                            </a>
+                        </li>
+                        <li class="header__list-item">
+                            <a class="header__list-link" href="PROTO-D-teacher.html">
+                                <img src="images/icons/presentation-chart.svg" alt="" class="header__icon" width="40">Вид учителя
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="header__account">
+                        <img src="images/icons/user.svg" alt="acc" width="48">
+                        <a class="header__account-text" href="/">Ученик</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="grading">
+                <div class="grading__up-panel">
+                    <h1 class="grading__text">Успеваемость</h1>
+                    <div class="grading__buttons">
+                        <select name="Четверть" class="grading__selector">
+                            <option value="First" selected>1 Четверть</option>
+                            <option value="Second">2 Четверть</option>
+                            <option value="Third">3 Четверть</option>
+                            <option value="Fourth">4 Четверть</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grading__container">
+                    <h3 class="grading__caption">Ваши оценки</h3>
+                    <div class="grading__table-container">
+                        <table class="grading__table">
+                            <colgroup>
+                                <col class="grading__table-col-name">
+                                <col class="grading__table-col-grade">
+                                <col class="grading__table-col-grade">
+                                <col class="grading__table-col-grade">
+                                <col class="grading__table-col-grade">
+                                <col class="grading__table-col-grade">
+                                <col class="grading__table-col-final">
+                            </colgroup>
+                            <thead>
+                                <tr>
+                                    <th>Русский Язык</th>
+                                    <th>02.11</th>
+                                    <th>03.11</th>
+                                    <th>04.11</th>
+                                    <th>05.11</th>
+                                    <th>06.11</th>
+                                    <th>Четвертная</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Алгебра</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade four">4</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade four">4</p></td>
+                                    <td><p class="grading__table-grade four">4</p></td>
+                                    <td><p class="grading__table-grade four final">4 (4,4)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Геометрия</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>ВиС</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Обществознание</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Инд. Проект</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Иностранный язык</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>География</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Биология</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Химия</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>Физическая культура</td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five">5</p></td>
+                                    <td><p class="grading__table-grade five final">5 (5)</p></td>
+                                </tr>
+                            </tbody>
+
+                            <tbody>
+                                <tr>
+                                    <td>Физика</td>
+                                    <td><p class="grading__table-grade two">2</p></td>
+                                    <td></td>
+                                    <td><p class="grading__table-grade two">2</p></td>
+                                    <td><p class="grading__table-grade other">Н</p></td>
+                                    <td><p class="grading__table-grade three">3</p></td>
+                                    <td><p class="grading__table-grade two final">2 (2, 33)</p></td>
+                                </tr>
+                            </tbody>
+                            <tbody>
+                                <tr>
+                                    <td>История</td>
+                                    <td><p class="grading__table-grade other">Н</p></td>
+                                    <td><p class="grading__table-grade one">1</p></td>
+                                    <td><p class="grading__table-grade other">Б</p></td>
+                                    <td><p class="grading__table-grade other">Н</p></td>
+                                    <td></td>
+                                    <td><p class="grading__table-grade other final">Н/А</p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <nav class="selector">
+            <div class="selector__container">
+                <ul class="selector__list">
+                    <li class="selector__list-item">
+                        <a href="PROTO-D-student.html" class="header__list-link">
+                            <img src="images/icons/calendar-dates.svg" alt="" width="40">Дневник
+                        </a>
+                    </li>
+                    <li class="selector__list-item">
+                        <a href="PROTO-D-student-uspevaemost.html" class="header__list-link active">
+                            <img src="images/icons/book-open.svg" alt="" width="40">Успеваемость
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </body>
+</html>
